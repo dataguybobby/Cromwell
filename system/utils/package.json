@@ -56,7 +56,7 @@
     "style-loader": "3.2.1",
     "symlink-dir": "5.0.1",
     "tslib": "2.4.1",
-    "webpack": "5.65.0",
+    "webpack": "5.104.1",
     "yargs-parser": "20.2.9"
   },
   "devDependencies": {
